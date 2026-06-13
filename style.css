@@ -254,9 +254,7 @@ width:72px;
     height:160px;
     margin:60px auto;
 }
-.button.turquoise-bg.beige.shadow:hover{
-    color: #E0E1D7;
- } 
+
 
 /*Testimonials section*/
 #testimonials{
@@ -393,6 +391,7 @@ border-right:none
 }
 #hero-logo{
     width:96px;
+    margin-top: -8px;
 }
 h1{
     font-size: 2.6rem;
@@ -406,6 +405,9 @@ h3{
 p{
     font-size: 1rem;
 }
+ul{
+    justify-content: space-between;
+}
 button{
     font-size: 0.9rem;
 }
@@ -415,7 +417,6 @@ button{
 .testimonials-textbox{
     max-width: 50%;
     padding:30px 10px 60px;
-    height: 320px;
 }
 #middle
 {
