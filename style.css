@@ -70,7 +70,7 @@ font-family: "Figtree", sans-serif;
   font-optical-sizing: auto;
   margin: 30px auto;
   max-width: 72%;
-  font-size: 1.8rem;
+  font-size: 1.4rem;
 }
 h3{
 font-family: "Zen Antique", serif;
@@ -90,7 +90,7 @@ p{
 font-family: "Figtree", sans-serif;
   font-optical-sizing: auto;
   margin: 30px auto;
-   font-size:1;
+   font-size:1rem;
 }
 .italic{
 font-style: italic;
@@ -120,7 +120,7 @@ li{
 /*boxes*/
 .container{
     width: 80%;
-    margin:30px auto;
+    margin:0 auto 30px;
 }
 .box-shadow{
  box-shadow: rgba(0, 0, 0, 0.35) 0px 14px 28px, rgba(0, 0, 0, 0.32) 0px 10px 10px;
@@ -197,6 +197,7 @@ margin: 30px auto;
 #about-box{
     width:100%;
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-around;
 }
 #profile-pic{
@@ -239,6 +240,9 @@ width:72px;
     text-align: center;
     margin: auto;
 }
+#sold,#client{
+    width: 50%;
+}
 .huge{
      font-family: "Zen Antique", serif;
     font-size: 100px;
@@ -259,6 +263,7 @@ width:72px;
 }
 #testimonials-flexbox{
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-evenly;
 
   
@@ -288,6 +293,7 @@ width:72px;
 }
 #footer-box{
    display: flex;
+   flex-wrap: wrap;
    justify-content: space-evenly;
 }
 #contact,#list{
@@ -340,9 +346,105 @@ width:72px;
     margin:5px 0;
 
 }
-@media only screen and (max-width: 769px) {
-  
 
+
+
+
+@media only screen and (max-width: 1150px) {
+  .container{
+    width:90%;
+   }
+   #hero-textbox{
+     max-width: 100%;   
+    }
+   li>a{
+font-size: smaller;
+border-right: 0.5px solid beige;
+padding-right:3px;
+    }
+    a#ahero-logo{
+border-right:none
+    }
+  
+    #about-text,#profile-pic,#whyme-textbox,#rating{
+        max-width:100%;
+    }
+    h4{
+        font-size: 1rem;
+    }
+    .huge{
+        font-size: 80px;
+    }
+     .testimonials-textbox{
+    margin-top: -100px;
+  }
+    }
+@media only screen and (max-width:780px) {
+  .container{
+    width:95%;
+  }
+.display{
+    display:none;
+}
+#hero-textbox{
+    padding:30px;
+}
+#hero-logo{
+    width:96px;
+}
+h1{
+    font-size: 2.6rem;
+}
+h2{
+    font-size: 1.2rem;
+}
+h3{
+    font-size: 20px;
+}
+p{
+    font-size: 0.8rem;
+}
+button{
+    font-size: 0.9rem;
+}
+#testimonials{
+    padding-bottom: 0;
+}
+.testimonials-textbox{
+    max-width: 50%;
+    padding:30px 10px 60px;
+    height: 320px;
+}
+#middle
+{
+    margin-top: -80px;
+}
+ #list,#contact{
+    width:100%;
+ }
+ #list{
+    margin-top:30px;
+ }
     }
     @media only screen and (max-width: 480px) {
+  .container{
+    width:100%;
+  }
+ nav{
+    padding-left: 0;
+    padding-right: 0;
+ }
+  .testimonials-textbox{
+    margin-top: -90px;
+  }
+  #middle
+{
+    margin-top: -60px;
+}
+.icon{
+    margin-right: 20px;
+}
+li{
+    font-size: 0.9rem;
+}
     }
